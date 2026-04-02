@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "PropProfit",
+    "slug": "proprofit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1E6B4F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.proprofit.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1E6B4F"
+      },
+      "package": "com.proprofit.app"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3001"
+    }
+  }
+}
